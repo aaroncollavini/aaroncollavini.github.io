@@ -1,393 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Aaron Collavini – Physics & Philosophy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="PhD student in theoretical physics and philosophy. Research interests: foundations of gravity, space-time structure.">
-
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-
-<script>
-  window.MathJax = {
-    tex: {
-      inlineMath: [['$', '$'], ['\\(', '\\)']]
-    }
-  };
-</script>
-
-<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-
-  
-<style>
-
-/* RESET */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-/* BODY */
-body {
-  font-family: 'Roboto', sans-serif;
-  background: linear-gradient(135deg, #eef2f7, #dde6f1);
-  color: #1e1e1e;
-  line-height: 1.65;
-}
-
-/* CONTAINER */
-.container {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 60px 20px;
-}
-/* ================= RESEARCH PHOTO ================= */
-
-.research-photo-section {
-  padding: 20px;
-  overflow: hidden;
-}
-
-.research-photo-section img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: cover;
-  object-position: contain;
-  border-radius: 10px;
-}
-
-.research-photo-section figcaption {
-  margin-top: 12px;
-  font-size: 0.9em;
-  color: #777;
-  font-style: italic;
-}
-.back-to-top {
-  display: block;
-  width: fit-content;
-  margin: 0 auto 30px auto;
-  padding: 11px 24px;
-  background: #0a2540;
-  color: white;
-  border-radius: 25px;
-  font-size: 0.95em;
-  transition: background 0.2s;
-}
-
-.back-to-top:hover {
-  background: #1f4e79;
-  text-decoration: none;
-}
-  
-/* CARD */
-.card {
-  background: #fff;
-  border-radius: 16px;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-  padding: 45px;
-  margin-bottom: 55px;
-}
-
-/* ================= HERO ================= */
-.hero {
-  text-align: center;
-  padding-top: 20px;
-}
-
-/* FOTO: più in basso + leggermente shift a destra */
-.profile-photo {
-  width: 260px;
-  height: 260px;
-  border-radius: 50%;
-
-  background-image: url("Foto_Aaron.jpg");
-  background-size: 70%;
-  background-position: 50% 0%;
-  background-repeat: no-repeat;
-
-  display: block;
-  margin: 0 auto 25px auto;
-
-  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
-}
-
-/* NAME */
-h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: 2.8em;
-  color: #0a2540;
-  margin-bottom: 8px;
-}
-
-/* SUBTITLE */
-.subtitle {
-  font-size: 1.15em;
-  color: #4a6fa5;
-  margin-bottom: 10px;
-}
-
-/* AFFILIATIONS */
-.affiliations {
-  margin-bottom: 6px;
-  color: #333;
-}
-
-/* LINKS */
-a {
-  color: #1f4e79;
-  text-decoration: none;
-  font-weight: 500;
-}
-
-a:hover {
-  text-decoration: underline;
-}
-
-/* ================= NAV ================= */
-nav {
-  display: flex;
-  justify-content: center;
-  gap: 15px;
-  flex-wrap: wrap;
-
-  margin-bottom: 70px; /* 🔥 più spazio sotto nav */
-}
-
-nav a {
-  background: #0a2540;
-  color: white;
-  padding: 10px 22px;
-  border-radius: 25px;
-}
-
-/* ================= SECTIONS SPACING ================= */
-.card h2 {
-  margin-bottom: 25px;
-}
-
-/* ================= PUBLICATIONS ================= */
-.publication {
-  margin-bottom: 28px;
-}
-
-.publication h3 {
-  margin-bottom: 8px;
-  font-size: 1.1em;
-  color: #0a2540;
-}
-
-.publication p {
-  margin-bottom: 0;
-}
-
-.publications-title-space {
-  margin-bottom: 30px;
-}
-
-/* ================= CV BUTTON ================= */
-.cv-button {
-  display: inline-block;
-  padding: 12px 26px;
-  background: #1f4e79;
-  color: #fff;
-  border-radius: 25px;
-  font-weight: 500;
-  transition: 0.2s;
-}
-
-.cv-button:hover {
-  background: #163a5f;
-}
-
-/* ================= CONTACT ================= */
-.contact-block {
-  margin-bottom: 18px;
-}
-
-.contact-block strong {
-  display: block;
-  color: #0a2540;
-  margin-bottom: 5px;
-}
-/* ================= ABOUT ================= */
-#research p {
-  text-align: justify;
-}
-/* RESPONSIVE */
-@media (max-width: 700px) {
-  .hero {
-    text-align: center;
-  }
-
-  .profile-photo {
-    transform: none;
-  }
-}
-
-</style>
+  <meta charset="UTF-8">
+  <title>Home | Aaron Collavini</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aaron Collavini – Physics and Philosophy. Research on the foundations of gravity and space-time structure.">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
-
 <body>
+  <div class="container">
+    <header class="site-header">
+      <div class="header-top">
+        <a class="site-name" href="index.html">Aaron Collavini</a>
+        <span class="site-tagline">Physics &amp; Philosophy</span>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+<a href="research.html" class="">Research</a>
+<a href="publications.html" class="">Publications</a>
+<a href="cv.html" class="">CV & Contact</a>
+      </nav>
+    </header>
 
-<div class="container">
-
-  <!-- HERO -->
-  <div class="card hero">
-
-<div class="profile-photo"></div>
-
-    <h1>Aaron Collavini</h1>
-
-    <p class="subtitle">PhD Candidate in Physics & Philosophy</p>
-
-    <p class="affiliations">
+    <main>
       
-      <a href="https://dmif.uniud.it/it/didattica/dottorato/smf/dottorandi/aaron-collavini" target="_blank">University of Udine</a>
-      ·
-      <a href="https://www.unige.ch/lettres/philo/collaborateurs/doctorants/aaron-collavini" target="_blank">University of Geneva</a>
-      <br>
-      
-      <a href="https://www.infn.it/en/" target="_blank">INFN</a>
-      ·
-      <a href="https://genevasymmetrygroup.wordpress.com/" target="_blank">Geneva Symmetry Group</a>
-      ·
-      <a href="https://ph2rg.uniud.it" target="_blank">U$\Phi^2$S</a>
-    </p>
-
-  </div>
-
-  <!-- NAV -->
-  <nav>
-    <a href="#research">Research</a>
-    <a href="#publications">Publications</a>
-    <a href="#cv">CV</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-<!-- RESEARCH -->
-<section id="research" class="card">
-
-
-
-<!-- RESEARCH -->
-<section id="research" class="card">
-
-  <h2>About me</h2>
-
-  <p>
-   Hello everyone!<br><br>
-
-I am an Italian student pursuing a double PhD degree in Physics (<b>University of Udine</b>) and in Philosophy (<b>University of Geneva</b>). I have also been a visiting researcher at the <b>University of California (Irvine)</b> and at the <b>International School for Advanced Studies (SISSA, Trieste)</b>. I am affiliated with the <em>National Institute of Nuclear Physics</em>, member of the <em>Geneva Symmetry Group</em> and co-founder of the <em>Philosophy and Foundations of Physics Seminar</em> (U$\Phi^2$S) at the University of Udine.<br><br>
-
-I obtained a B.Sc. (2019) and M.Sc. (2022) in Physics from the University of Trieste and an M.A. in Philosophy from the University of Italian Switzerland (2025).<br><br>
-
-My research focuses on the foundations of gravitational theories, with particular attention to the geometrical structure of space-time and its interplay with matter. In particular, I am currently investigating the conceptual and mathematical foundations of torsion theories of gravity.
+<section class="card hero">
+  <div class="profile-photo" role="img" aria-label="Portrait of Aaron Collavini"></div>
+  <h1>Aaron Collavini</h1>
+  <p class="subtitle">PhD Candidate in Physics &amp; Philosophy</p>
+  <p class="affiliations">
+    <a href="https://dmif.uniud.it/it/didattica/dottorato/smf/dottorandi/aaron-collavini" target="_blank" rel="noopener">University of Udine</a>
+    ·
+    <a href="https://www.unige.ch/lettres/philo/collaborateurs/doctorants/aaron-collavini" target="_blank" rel="noopener">University of Geneva</a>
+    <br>
+    <a href="https://www.infn.it/en/" target="_blank" rel="noopener">INFN</a>
+    ·
+    <a href="https://genevasymmetrygroup.wordpress.com/" target="_blank" rel="noopener">Geneva Symmetry Group</a>
+    ·
+    <a href="https://ph2rg.uniud.it" target="_blank" rel="noopener">UΦ²S</a>
   </p>
-
 </section>
 
-<section id="publications" class="card">
-
-  <h2>Selected Publications</h2>
-
-  <div class="publications-title-space"></div>
-
-  <div class="publication">
-    <h3><a href="https://www.aphex.it/the-hole-argument-indeterminism-and-the-ontological-status-of-space-time/" target="_blank">The Hole Argument: Indeterminism and the Ontological Status of Space-Time</a></h3>
-    <p>
-      <em>APhEx</em>, 2026<br>
-    </p>
-  </div>
-
-  <div class="publication">
-    <h3><a href="https://royalsocietypublishing.org/rsta/article-abstract/383/2311/20230286/365484/On-the-viability-of-higher-order-theories?redirectedFrom=fulltext" target="_blank">On the Viability of Higher-Order Theories</a></h3>
-    <p>
-      with S. Ansoldi<br>
-      <em>Philosophical Transactions of the Royal Society A</em>, 2025<br>
-    </p>
-  </div>
-
-  <div class="publication">
-    <h3><a href="https://compass.onlinelibrary.wiley.com/doi/10.1111/phc3.70061" target="_blank">Ontologies for Quantum Field Theory</a></h3>
-    <p>
-      with L. Gasparinetti<br>
-      <em>Philosophy Compass</em>, 2025<br>
-    </p>
-  </div>
-
-  <div class="publication">
-    <h3><a href="https://www.aphex.it/particelle-in-fisica-moderna/" target="_blank">Particelle in Fisica Moderna</a></h3>
-    <p>
-      with L. Gasparinetti<br>
-      <em>APhEx</em>, 2025<br>
-    </p>
-  </div>
-
+<section class="card">
+  <h2>About me</h2>
+  <p>Hello everyone!</p>
+  <p>I am an Italian student pursuing a double PhD degree in Physics (<b>University of Udine</b>) and in Philosophy (<b>University of Geneva</b>). I have also been a visiting researcher at the <b>University of California (Irvine)</b> and at the <b>International School for Advanced Studies (SISSA, Trieste)</b>. I am affiliated with the <em>National Institute of Nuclear Physics</em>, member of the <em>Geneva Symmetry Group</em> and co-founder of the <em>Philosophy and Foundations of Physics Seminar</em> (UΦ²S) at the University of Udine.</p>
+  <p>I obtained a B.Sc. (2019) and M.Sc. (2022) in Physics from the University of Trieste and an M.A. in Philosophy from the University of Italian Switzerland (2025).</p>
+  <p>My research focuses on the foundations of gravitational theories, with particular attention to the geometrical structure of space-time and its interplay with matter. In particular, I am currently investigating the conceptual and mathematical foundations of torsion theories of gravity.</p>
 </section>
 
-<!-- CV -->
-<section id="cv" class="card">
+    </main>
 
-  <h2>Curriculum Vitae</h2>
-
-  <a href="CV_Aaron.pdf" class="cv-button" target="_blank">
-    Download CV
-  </a>
-
-</section>
-  
-<!-- RESEARCH PHOTO -->
-<section class="card research-photo-section">
-
-  <img src="Research.jpg" alt="Research photograph">
-<figcaption>
-      Research on the foundations of space-time and gravity.
-    </figcaption>
-</section>
-
-  
-<!-- CV -->
-<section id="cv" class="card">
-
-  <h2>Curriculum Vitae</h2>
-
-  <a href="CV_Aaron.pdf" class="cv-button" target="_blank">
-    Download CV
-  </a>
-
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="card">
-
-  <h2>Contact</h2>
-
-  <div class="contact-block">
-    <strong>University of Udine</strong>
-    <a href="mailto:collavini.aaron@spes.uniud.it">
-      collavini.aaron@spes.uniud.it
-    </a>
+    <div class="back-to-top-wrap">
+      <a href="#" class="back-to-top">↑ Back to top</a>
+    </div>
+    <footer class="site-footer">© Aaron Collavini</footer>
   </div>
-
-  <div class="contact-block">
-    <strong>University of Geneva</strong>
-    <a href="mailto:aaron.collavini@etu.unige.ch">
-      aaron.collavini@etu.unige.ch
-    </a>
-  </div>
-
-</section>
-<a href="#" class="back-to-top">↑ Back to top</a>
- <style>  html {
-  scroll-behavior: smooth;
-}</style>
-
-<footer style="text-align:center; padding:30px; color:#666;">
-  © Aaron Collavini
-</footer>
-
 </body>
 </html>
